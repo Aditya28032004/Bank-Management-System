@@ -66,9 +66,4 @@ The Bank Management System can be used in:
 
 ---
 
-## 👩‍💻 Author
 
-### **Harshada Dhumal**
-
-💻 B.Sc. Computer Science
-🚀 Java Full Stack Developer 
